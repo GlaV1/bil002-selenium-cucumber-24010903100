@@ -21,6 +21,9 @@ public abstract class BasePage {
 
     private static final Duration ZAMAN_ASIMI = Duration.ofSeconds(10);
 
+    /** Sitenin her sayfasında aynı yerde duran yeşil/kırmızı bildirim kutusu. */
+    private static final By BILDIRIM = By.id("flash");
+
     protected final WebDriver driver;
     protected final WebDriverWait wait;
 
@@ -59,6 +62,13 @@ public abstract class BasePage {
     /** Eleman şu an görünüyor mu? Beklemeden bakar (DOM'da hiç yoksa da false). */
     protected boolean simdiGorunuyorMu(By konum) {
         return driver.findElements(konum).stream().anyMatch(WebElement::isDisplayed);
+    }
+
+    /**
+     * Bildirim kutusunun metni. Kutunun sonunda kapatma işareti (×) olduğu için yalnızca ilk satır alınır.
+     */
+    public String bildirim() {
+        return metin(BILDIRIM).split("\n")[0].trim();
     }
 
     public String mevcutAdres() {

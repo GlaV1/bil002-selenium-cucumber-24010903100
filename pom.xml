@@ -73,6 +73,12 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
                 <!-- Komut satırındaki -Dheadless=true ayarını Surefire testlere kendisi geçirir -->
+                <configuration>
+                    <!-- Surefire varsayılan olarak yalnızca *Test.java adlarını arar; koşucumuzu açıkça tanıtıyoruz -->
+                    <includes>
+                        <include>**/CucumberTestRunner.java</include>
+                    </includes>
+                </configuration>
             </plugin>
         </plugins>
     </build>
