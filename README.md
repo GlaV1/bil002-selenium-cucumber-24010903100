@@ -24,10 +24,10 @@ bir site. Seçme nedenleri:
 
 | Feature dosyası | Sayfa(lar) | Senaryo | Pozitif / Negatif | Scenario Outline |
 |---|---|---:|---|---|
-| `giris.feature` | `/login`, `/secure` | 8 | 2 pozitif, 6 negatif | ✔ (5 geçersiz giriş) |
-| `dinamik_yukleme.feature` | `/dynamic_loading/1`, `/2` | 4 | 2 pozitif, 2 negatif | ✔ (2 örnek) |
-| `acilir_menu.feature` | `/dropdown` | 4 | 4 pozitif | ✔ (2 seçenek) |
-| **Toplam** | 5 sayfa, 3 işlev | **16** | | **3** |
+| `giris.feature` | `/login`, `/secure` | 4 (8 çalıştırma) | 2 pozitif, 6 negatif | ✔ (5 geçersiz giriş) |
+| `dinamik_yukleme.feature` | `/dynamic_loading/1`, `/2` | 3 (4 çalıştırma) | 2 pozitif, 2 negatif | ✔ (2 örnek) |
+| `acilir_menu.feature` | `/dropdown` | 3 (4 çalıştırma) | 4 pozitif | ✔ (2 seçenek) |
+| **Toplam** | 5 sayfa, 3 işlev | **10 (16 çalıştırma)** | | **3** |
 
 ## Proje yapısı
 
